@@ -1,0 +1,2 @@
+# Idk-
+Gag script
